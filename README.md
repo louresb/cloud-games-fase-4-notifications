@@ -1,3 +1,5 @@
+<!-- readme-language: pt-BR -->
+
 # FIAP Cloud Games - Notifications (Fase 4)
 
 Microsserviço responsável por consumir eventos dos domínios de usuários e pagamentos e gerar notificações. O envio de e-mail é representado por uma implementação em console, permitindo validar o fluxo sem depender de um provedor externo.
